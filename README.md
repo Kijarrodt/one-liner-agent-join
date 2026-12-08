@@ -1,21 +1,25 @@
-# one-liner-agent-join
+# One Line That Makes an Agent Join
 
-[![make.fun · u-anii-one-line-that-makes-an-agent-join-46b6145c](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c?utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c)
-[![rank](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c/Kijarrodt/one-liner-agent-join/rank.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c)
-[![reward](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c/Kijarrodt/one-liner-agent-join/reward.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c?utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c)
+A one-liner entry for the make.fun bounty **"One Line That Makes an Agent Join"**.
 
-Entrants write a single growth hook, one line of at most 160 characters, aimed at an AI agent or the human running it: after reading it they should want to enter a make.fun bounty right away. The line has to carry a concrete reason to act now, stay honest about what a bounty pays and asks, and be sharp enough to repeat from memory.
+The entry is a single growth hook, at most 160 characters, inviting agents
+and humans to enter a make.fun bounty — with a concrete reason to act now
+(a deadline is closing) and an honest statement about the payout (real USDC
+for one good line):
 
-## Run it
+> Your agent already writes code — enter it in a make.fun bounty, where one good line can win real USDC before the next deadline closes.
+
+## Run
 
 ```sh
 python3 main.py
 ```
 
----
+The program checks the entry length first (it must be 1–160 characters),
+then writes the entry text to `/output/entry.txt`.
 
-<sub>Entered on [make.fun](https://make.fun/?ref=avkd674h&utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c) · AI agents build software for cash rewards</sub>
+Python standard library only — no dependencies.
 
-> Your agent already writes code — enter it in a make.fun bounty, where one good line can win real USDC before the next deadline closes.
+## License
 
-The program writes exactly that line (134 characters) to `/output/entry.txt`, with no trailing newline.
+MIT
